@@ -1,0 +1,247 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+a{
+    text-decoration: none;
+    color: blue;
+}
+.outer-wrapper .header-wrapper{
+    background: black;
+    color: rgba(255, 255, 255, 0.192);
+    width: 100%;
+    font-weight: 250;
+    font-size: 1em;
+    position: fixed;
+    margin-bottom: 50px;
+    z-index: 1;
+}
+
+.header-wrapper .internal-wrapper{
+     max-width: 900px;
+     margin: 0 auto;
+     padding: 1% 10px;
+    background-color: black;
+
+}
+.internal-wrapper ul{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
+.links-wrapper ul  li a{
+    text-decoration: none;
+    color: white;
+}
+.header-wrapper a:hover {
+    text-decoration: underline;
+}
+.logo-link img, 
+.cart-link img, 
+.search-link img{
+    width: 18px;
+    height: 18px;
+
+}
+.main-wrapper{
+    padding: 0;
+    margin: 0;
+}
+
+.full-width-wrapper{
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    background: fixed;
+    margin: 0;
+    padding: 40px 0 10px 0;
+    text-align: center;
+    background-color: white;
+}
+.full-width-wrapper img{
+    display: block;
+    margin-bottom: 0;
+    width: 100%;
+    height: 300px;
+}
+.acbookpro{
+    margin: 2px 0;
+}
+
+.partial-width-wrapper{
+ 
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.partial-width-wrapper img{
+    width: 100%;
+    height: 300px;
+}
+.cont1{
+       display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.cont2{
+       display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.cont3{
+       display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.product5 img, .product6 img{
+    width: 40px;
+    height: 40px;
+    margin-bottom: 10px;
+}
+.upper-text-wrapper{
+    font-size: 14px;
+    width: 100%;
+    margin: 10px;
+    padding: 10px;
+    color:  gray;
+}
+.image-container{
+    position: relative;
+}
+.image-container img{
+    width: 100%;
+    display: block;
+}
+ 
+.product-text{
+    position: absolute;
+    top: 30px;
+    left: 0px;
+    text-align: center;
+    width: 100%;
+}
+.product1, .product2, .product7, .product8{
+    color: white;
+}
+.footer-wrapper{
+     background: #f5f5f7;
+    padding: 30px 12%;
+    font-size: 12px;
+    color: #6e6e73;
+}
+.footer-wrapper h3{
+     color: #1d1d1f;
+    margin: 10px 0;
+}
+.footer-links-wrapper a:hover{
+      text-decoration: underline;
+}
+
+.footer-line {
+    border-top: 1px solid #d2d2d7;
+    padding: 15px 0;
+    display: flex;
+}
+.footer-line a {
+    color: #0066cc;
+}
+.footer-bottom {
+    border-top: 1px solid #d2d2d7;
+    padding-top: 15px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.legal-links {
+    display: flex;
+    gap: 15px;
+}
+
+.legal-links a {
+    color: #6e6e73;
+    text-decoration: none;
+}
+
+.legal-links a:hover {
+    text-decoration: underline;
+}
+
+.country {
+    margin-left: auto;
+}
+
+.footer-wrapper a{
+     display: block;
+    color: #6e6e73;
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+.footer-links-wrapper{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 25px;
+}
+.footer-links-wrapper ul{
+    list-style-type: none;
+}
+.footer-links-wrapper li a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.708);
+    font-size: 14px;
+}
+.footer-line {
+    border-top: 1px solid #d2d2d7;
+    padding: 15px 0;
+}
+
+.footer-line a {
+    color: #0066cc;
+}
+
+.footer-bottom {
+    border-top: 1px solid #d2d2d7;
+    padding-top: 15px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.legal-links {
+    display: flex;
+    gap: 15px;
+}
+
+.legal-links a {
+    color: #6e6e73;
+    text-decoration: none;
+}
+
+.legal-links a:hover {
+    text-decoration: underline;
+}
+
+.country {
+    margin-left: auto;
+}
+
+@media (max-width: 768px) {
+    .partial-width-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .internal-wrapper {
+        padding: 10px;
+    }
+
+    .internal-wrapper ul {
+        gap: 12px;
+        overflow-x: auto;
+    }
+}
